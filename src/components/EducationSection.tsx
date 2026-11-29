@@ -39,21 +39,21 @@ const qualifications = [
 
 const EducationSection = () => {
   return (
-    <section id="education" className="px-6 py-24">
+    <section id="education" aria-labelledby="education-heading" className="px-6 py-24">
       <div className="max-w-3xl mx-auto">
         <div className="flex items-center gap-3 mb-12">
-          <GraduationCap className="w-5 h-5 text-accent" />
-          <h2 className="font-display text-3xl md:text-4xl text-foreground">Education & Qualifications</h2>
+          <GraduationCap className="w-5 h-5 text-accent" aria-hidden="true" />
+          <h2 id="education-heading" className="font-display text-3xl md:text-4xl text-foreground">Education & Qualifications</h2>
         </div>
 
         <div className="space-y-8">
           {degrees.map((degree, index) => (
-            <div key={index} className="p-8 rounded-lg bg-card border border-border">
+            <article key={index} className="p-8 rounded-lg bg-card border border-border">
               <p className="font-body text-xs tracking-[0.2em] uppercase text-accent mb-3">{degree.period}</p>
               <h3 className="font-display text-xl text-foreground mb-2">{degree.title}</h3>
               <p className="font-body text-sm text-muted-foreground mb-4">{degree.institution}</p>
               <p className="font-body text-sm text-muted-foreground leading-relaxed">{degree.description}</p>
-            </div>
+            </article>
           ))}
 
           <div className="p-8 rounded-lg bg-card border border-border">

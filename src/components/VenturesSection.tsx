@@ -38,15 +38,15 @@ const sideProjects = [
 
 const VenturesSection = () => {
   return (
-    <section id="ventures" className="px-6 py-24">
+    <section id="ventures" aria-labelledby="ventures-heading" className="px-6 py-24">
       <div className="max-w-3xl mx-auto">
-        {/* Startup */}
+        {/* Passion Project */}
         <div className="flex items-center gap-3 mb-12">
-          <Rocket className="w-5 h-5 text-accent" />
-          <h2 className="font-display text-3xl md:text-4xl text-foreground">Passion Project</h2>
+          <Rocket className="w-5 h-5 text-accent" aria-hidden="true" />
+          <h2 id="ventures-heading" className="font-display text-3xl md:text-4xl text-foreground">Passion Project</h2>
         </div>
 
-        <div className="p-8 rounded-lg bg-card border border-border mb-12">
+        <article className="p-8 rounded-lg bg-card border border-border mb-12">
           <div className="flex items-start justify-between gap-4 mb-4">
             <div>
               <p className="font-body text-xs tracking-[0.2em] uppercase text-accent mb-2">Product Owner · Personal Project</p>
@@ -57,17 +57,20 @@ const VenturesSection = () => {
                 href="https://womanie.info/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Visit Womanie website"
                 className="flex items-center gap-1.5 text-accent hover:text-foreground transition-colors font-body text-sm"
               >
-                Visit <ExternalLink className="w-3.5 h-3.5" />
+                Visit <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
               </a>
               <a
                 href="https://github.com/gihsism/womanie-bloom-care"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Womanie source code on GitHub"
+                title="Womanie on GitHub"
                 className="text-accent hover:text-foreground transition-colors"
               >
-                <Github className="w-4 h-4" />
+                <Github className="w-4 h-4" aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -81,28 +84,30 @@ const VenturesSection = () => {
               </span>
             ))}
           </div>
-        </div>
+        </article>
 
         {/* Side Projects */}
         <div id="side-projects" className="flex items-center gap-3 mb-8 scroll-mt-24">
-          <Code className="w-5 h-5 text-accent" />
-          <h2 className="font-display text-3xl md:text-4xl text-foreground">Side Projects</h2>
+          <Code className="w-5 h-5 text-accent" aria-hidden="true" />
+          <h2 id="side-projects-heading" className="font-display text-3xl md:text-4xl text-foreground">Side Projects</h2>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
           {sideProjects.map((project) => (
-            <div key={project.name} className="p-6 rounded-lg bg-card border border-border">
+            <article key={project.name} className="p-6 rounded-lg bg-card border border-border">
               <div className="flex items-start justify-between gap-3 mb-3">
-                <h4 className="font-display text-lg text-foreground">{project.name}</h4>
+                <h3 className="font-display text-lg text-foreground">{project.name}</h3>
                 <div className="flex items-center gap-2 shrink-0">
                   {project.url && (
                     <a
                       href={project.url}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={`Open ${project.name}`}
+                      title={`Open ${project.name}`}
                       className="text-accent hover:text-foreground transition-colors"
                     >
-                      <ExternalLink className="w-3.5 h-3.5" />
+                      <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                     </a>
                   )}
                   {project.github && (
@@ -110,9 +115,11 @@ const VenturesSection = () => {
                       href={project.github}
                       target="_blank"
                       rel="noopener noreferrer"
+                      aria-label={`${project.name} source code on GitHub`}
+                      title={`${project.name} on GitHub`}
                       className="text-accent hover:text-foreground transition-colors"
                     >
-                      <Github className="w-4 h-4" />
+                      <Github className="w-4 h-4" aria-hidden="true" />
                     </a>
                   )}
                 </div>
@@ -120,7 +127,7 @@ const VenturesSection = () => {
               <p className="font-body text-sm text-muted-foreground leading-relaxed">
                 {project.description}
               </p>
-            </div>
+            </article>
           ))}
         </div>
       </div>
