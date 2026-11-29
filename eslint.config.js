@@ -38,6 +38,7 @@ export default tseslint.config(
     },
   },
   {
+    extends: [js.configs.recommended],
     files: ["public/**/*.js"],
     languageOptions: {
       ecmaVersion: 2020,
@@ -48,13 +49,6 @@ export default tseslint.config(
       "no-implied-eval": "error",
       "no-new-func": "error",
       "no-script-url": "error",
-      "no-restricted-syntax": [
-        "error",
-        {
-          selector: "JSXAttribute[name.name='dangerouslySetInnerHTML']",
-          message: "Avoid dangerouslySetInnerHTML to prevent XSS/CSS injection vulnerabilities.",
-        },
-      ],
       "security/detect-object-injection": "off",
     },
   },

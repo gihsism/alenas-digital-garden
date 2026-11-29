@@ -59,8 +59,10 @@ const ChartContainer = React.forwardRef<
 ChartContainer.displayName = "Chart";
 
 const SAFE_CSS_IDENT_RE = /^[a-zA-Z0-9_-]+$/;
-const SAFE_CSS_COLOR_RE =
-  /^(?:#[0-9a-fA-F]{3,8}|[a-zA-Z]{1,32}|(?:rgb|rgba|hsl|hsla|oklch|oklab|lab|lch)\([0-9a-zA-Z.,%\s/+-]+\)|var\(--[a-zA-Z0-9_-]+\))$/;
+const SAFE_SIMPLE_COLOR_RE = /^(?:#[0-9a-fA-F]{3,8}|[a-zA-Z]{1,32}|var\(--[a-zA-Z0-9_-]+\))$/;
+const SAFE_COLOR_FN_RE = /^(?:rgb|rgba|hsl|hsla|oklch|oklab|lab|lch)\(([^()]+|[^()]*var\(--[a-zA-Z0-9_-]+\)[^()]*)\)$/;
+const SAFE_COLOR_ARGS_RE = /^[0-9a-zA-Z.,%\s/+-]+$/;
+const CSS_VAR_RE = /var\(--[a-zA-Z0-9_-]+\)/g;
 
 function sanitizeCssIdent(value: string): string | null {
   return SAFE_CSS_IDENT_RE.test(value) ? value : null;
@@ -68,7 +70,15 @@ function sanitizeCssIdent(value: string): string | null {
 
 function sanitizeCssColor(value: string): string | null {
   const trimmed = value.trim();
-  return SAFE_CSS_COLOR_RE.test(trimmed) ? trimmed : null;
+  if (SAFE_SIMPLE_COLOR_RE.test(trimmed)) {
+    return trimmed;
+  }
+  const fnMatch = SAFE_COLOR_FN_RE.exec(trimmed);
+  if (!fnMatch) {
+    return null;
+  }
+  const strippedArgs = fnMatch[1].replace(CSS_VAR_RE, "0");
+  return SAFE_COLOR_ARGS_RE.test(strippedArgs) ? trimmed : null;
 }
 
 const ChartStyle = ({ id, config }: { id: string; config: ChartConfig }) => {

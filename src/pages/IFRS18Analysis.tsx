@@ -29,7 +29,7 @@ export default function IFRS18Analysis() {
         src={src}
         className="flex-1 w-full border-0"
         allow="clipboard-write; fullscreen"
-        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-popups-to-escape-sandbox"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox"
         referrerPolicy="no-referrer"
       />
     </div>

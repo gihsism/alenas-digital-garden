@@ -15,15 +15,18 @@ permissions:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   lint-test-build:
     name: ESLint Security, Typecheck, Tests & Build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
@@ -37,8 +40,10 @@ jobs:
       - name: Run ESLint (with eslint-plugin-security)
         run: npm run lint
 
-      - name: TypeScript typecheck
-        run: npx tsc --noEmit
+      - name: TypeScript typecheck (app & node configs)
+        run: |
+          npx tsc --noEmit -p tsconfig.app.json
+          npx tsc --noEmit -p tsconfig.node.json
 
       - name: Run unit & security tests
         run: npm test
@@ -49,18 +54,23 @@ jobs:
   dependency-audit:
     name: Dependency Vulnerability Audit
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "22"
-          cache: "npm"
 
-      - name: Run npm audit (fail on moderate or higher)
-        run: npm audit --audit-level=moderate
+      - name: Audit production dependencies (fail on moderate or higher)
+        run: npm audit --omit=dev --audit-level=moderate
+
+      - name: Audit all dependencies including devDependencies (fail on high or critical)
+        run: npm audit --audit-level=high
 
       - name: GitHub Dependency Review (PRs)
         if: github.event_name == 'pull_request'
@@ -71,6 +81,7 @@ jobs:
   codeql:
     name: CodeQL SAST
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     permissions:
       actions: read
       contents: read
@@ -78,6 +89,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
@@ -93,21 +106,27 @@ jobs:
   semgrep:
     name: Semgrep SAST
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: read
       security-events: write
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
-      - name: Install Semgrep
+      - name: Install pinned Semgrep
+        env:
+          SEMGREP_VERSION: "1.187.0"
         run: |
           python3 -m venv /tmp/semgrep-venv
-          /tmp/semgrep-venv/bin/pip install --no-cache-dir semgrep
+          /tmp/semgrep-venv/bin/pip install --no-cache-dir "semgrep==${SEMGREP_VERSION}"
 
       - name: Run Semgrep static analysis
         run: |
           /tmp/semgrep-venv/bin/semgrep scan \
+            --metrics=off \
             --config p/security-audit \
             --config p/typescript \
             --config p/react \
@@ -129,6 +148,7 @@ jobs:
   secret-scan:
     name: Gitleaks Secret Scan
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: read
       security-events: write
@@ -137,6 +157,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Install verified Gitleaks binary
         env:

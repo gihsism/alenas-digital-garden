@@ -7,7 +7,7 @@ const IFRSdisclosurechecklist = () => (
     title="IFRS Disclosure Checklist"
     className="block w-screen h-screen border-0"
     allow="clipboard-write"
-    sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-popups-to-escape-sandbox"
+    sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-modals allow-popups allow-popups-to-escape-sandbox"
     referrerPolicy="no-referrer"
   />
 );
