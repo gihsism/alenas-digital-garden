@@ -1,16 +1,13 @@
 import { useEffect } from "react";
 import { ArrowLeft } from "lucide-react";
-
-const STREAMLIT_URL =
-  import.meta.env.VITE_IFRS18_STREAMLIT_URL ||
-  "https://gihsism-ifrs18tool-app-lcitfr.streamlit.app";
+import { buildStreamlitEmbedUrl } from "@/lib/embedUrl";
 
 export default function IFRS18Analysis() {
   useEffect(() => {
     document.title = "IFRS 18 Analysis Tool";
   }, []);
 
-  const src = `${STREAMLIT_URL}/?embed=true&embed_options=light_theme,show_padding`;
+  const src = buildStreamlitEmbedUrl(import.meta.env.VITE_IFRS18_STREAMLIT_URL);
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
@@ -26,11 +23,14 @@ export default function IFRS18Analysis() {
         </div>
       </header>
 
+      {/* Cross-origin HTTPS iframe: allow-same-origin grants the embedded app its own origin (not the parent's) */}
       <iframe
         title="IFRS 18 Conversion Tool"
         src={src}
         className="flex-1 w-full border-0"
-        allow="clipboard-read; clipboard-write; fullscreen"
+        allow="clipboard-write; fullscreen"
+        sandbox="allow-scripts allow-same-origin allow-forms allow-downloads allow-popups allow-popups-to-escape-sandbox"
+        referrerPolicy="no-referrer"
       />
     </div>
   );
