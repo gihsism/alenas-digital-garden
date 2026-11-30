@@ -16,7 +16,10 @@ const Index = () => {
       <EducationSection />
       <AdvocacySection />
       <ContactSection />
-      <footer className="py-8 text-center font-body text-xs text-muted-foreground tracking-wider">
+      <footer
+        className="py-8 text-center font-body text-xs text-muted-foreground tracking-wider"
+        suppressHydrationWarning
+      >
         © {new Date().getFullYear()} Alena Nikolskaia. All rights reserved.
       </footer>
     </main>

@@ -1,0 +1,21 @@
+{
+  "name": "Alena Nikolskaia",
+  "short_name": "Alena Nikolskaia",
+  "description": "Finance Advisor, AI Product Builder & Senior Manager at KPMG Switzerland based in Zurich.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#faf8f4",
+  "theme_color": "#faf8f4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "256x256",
+      "type": "image/x-icon"
+    }
+  ]
+}

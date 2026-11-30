@@ -2,11 +2,11 @@ import { User } from "lucide-react";
 
 const AboutSection = () => {
   return (
-    <section id="about" className="px-6 pt-4 pb-12">
+    <section id="about" aria-labelledby="about-heading" className="px-6 pt-4 pb-12">
       <div className="max-w-3xl mx-auto">
         <div className="flex items-center gap-3 mb-12">
-          <User className="w-5 h-5 text-accent" />
-          <h2 className="font-display text-3xl md:text-4xl text-foreground">About Me</h2>
+          <User className="w-5 h-5 text-accent" aria-hidden="true" />
+          <h2 id="about-heading" className="font-display text-3xl md:text-4xl text-foreground">About Me</h2>
         </div>
         <div className="space-y-6 font-body text-muted-foreground leading-relaxed">
           <p>

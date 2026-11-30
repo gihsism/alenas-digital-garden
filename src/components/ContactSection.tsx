@@ -2,11 +2,11 @@ import { Linkedin, MapPin, Github } from "lucide-react";
 
 const ContactSection = () => {
   return (
-    <section id="contact" className="px-6 py-24">
+    <section id="contact" aria-labelledby="contact-heading" className="px-6 py-24">
       <div className="max-w-3xl mx-auto text-center">
-        <h2 className="font-display text-3xl md:text-4xl text-foreground mb-6">Get in Touch</h2>
+        <h2 id="contact-heading" className="font-display text-3xl md:text-4xl text-foreground mb-6">Get in Touch</h2>
         <div className="flex items-center justify-center gap-2 text-muted-foreground font-body mb-8">
-          <MapPin className="w-4 h-4 text-accent" />
+          <MapPin className="w-4 h-4 text-accent" aria-hidden="true" />
           <span>Zurich, Switzerland</span>
         </div>
         <div className="flex flex-wrap justify-center gap-4">

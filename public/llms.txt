@@ -1,0 +1,33 @@
+# Alena Nikolskaia
+
+> Finance & accounting advisor, AI product builder, and Senior Manager in Accounting Advisory Services at KPMG Switzerland (Zurich). Over 13 years across Big Four external financial audit, Fortune 500 corporate finance (Hitachi Energy), and technical accounting advisory (IFRS, US GAAP, SOX, IPO readiness, M&A accounting), alongside hands-on AI product building.
+
+## Complete Profile
+
+- [Full Structured Profile (Markdown)](https://alenanikolskaia.com/llms-full.txt): Complete career history, education, credentials, projects, civic engagement, and verified links in one self-contained document.
+- [Homepage](https://alenanikolskaia.com/): Personal website of Alena Nikolskaia.
+
+## Projects & Tools
+
+- [IFRS 18 Conversion Tool](https://alenanikolskaia.com/IFRS18analysis): AI tool built to analyse financial statements for IFRS 18 impact, including P&L, balance sheet, and cash flow presentation, aggregation analysis, MPM disclosures, and transition reconciliation. Source: https://github.com/gihsism/ifrs18tool
+- [IFRS Disclosure Checklist](https://alenanikolskaia.com/disclosurechecklistIFRS): AI-powered IFRS disclosure compliance analyser for financial reporting teams. Source: https://github.com/gihsism/disclosure-checklist
+- [StudiesCheck](https://studiescheck.com/): Degree planning and ECTS progress tracker for ETH Zurich MAS MTEC students. Source: https://github.com/gihsism/mtec-tracker
+- [Womanie](https://womanie.info/): Non-commercial personal passion project in women's health where Alena serves as end-to-end product owner (AI-assisted cycle tracking, symptom logging, medical document management). Source: https://github.com/gihsism/womanie-bloom-care
+- [Accounting for AI Software](https://github.com/gihsism/accountingforaisoftwarev2): Exploration of accounting for AI-generated software and digital assets under IFRS and US GAAP.
+- [Autonomous Agent (AI Market Radar)](https://github.com/gihsism/job-monitor-agent): Sandbox project for production-style agentic workflows (scraping, LLM ranking, scheduling, digests).
+- [GenAI Zurich 2026 Schedule](https://alenanikolskaia.com/gaz26_schedule.html): Interactive conference schedule for GenAI Zurich 2026.
+
+## Credentials & Education
+
+- **MAS in Management, Technology & Economics (MTEC)** — ETH Zurich (in progress, expected Jun 2027)
+- **CAS in Artificial Intelligence and Software Development** — ETH Zurich (2024)
+- **Swiss Audit License** (2020)
+- **ACCA Member** (Association of Chartered Certified Accountants, 2016)
+- **BSc in Finance** — Higher School of Economics (2016)
+- **MSc in Sociology** — Lomonosov Moscow State University (2011)
+
+## Verified External Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/alena-n-80966153/)
+- [GitHub](https://github.com/gihsism)
+- [Future Russia CH (Verein Russland der Zukunft)](https://www.futurerussia.ch/en)

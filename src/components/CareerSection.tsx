@@ -37,23 +37,23 @@ const roles = [
 
 const CareerSection = () => {
   return (
-    <section id="career" className="px-6 pt-12 pb-24 bg-card">
+    <section id="career" aria-labelledby="career-heading" className="px-6 pt-12 pb-24 bg-card">
       <div className="max-w-3xl mx-auto">
         <div className="flex items-center gap-3 mb-12">
-          <Briefcase className="w-5 h-5 text-accent" />
-          <h2 className="font-display text-3xl md:text-4xl text-foreground">Professional Career</h2>
+          <Briefcase className="w-5 h-5 text-accent" aria-hidden="true" />
+          <h2 id="career-heading" className="font-display text-3xl md:text-4xl text-foreground">Professional Career</h2>
         </div>
         <div className="space-y-12">
           {roles.map((role, i) => (
-            <div key={i} className="border-l-2 border-accent pl-8 relative">
-              <div className="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-accent" />
+            <article key={i} className="border-l-2 border-accent pl-8 relative">
+              <div className="absolute -left-[7px] top-1 w-3 h-3 rounded-full bg-accent" aria-hidden="true" />
               <p className="font-body text-xs tracking-[0.2em] uppercase text-accent mb-2">
                 {role.period} · {role.location}
               </p>
               <h3 className="font-display text-xl md:text-2xl text-foreground mb-1">{role.title}</h3>
               <p className="font-body text-sm font-medium text-muted-foreground mb-3">{role.company}</p>
               <p className="font-body text-muted-foreground leading-relaxed">{role.description}</p>
-            </div>
+            </article>
           ))}
         </div>
       </div>

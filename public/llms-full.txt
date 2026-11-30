@@ -1,0 +1,111 @@
+# Alena Nikolskaia — Full Profile
+
+- **Canonical URL:** https://alenanikolskaia.com/
+- **Location:** Zurich, Switzerland
+- **Headline:** Finance & Accounting · AI · Product Owner
+- **Current Role:** Senior Manager, Technical Accounting Advisory Services at KPMG Switzerland (Zurich)
+- **LinkedIn:** https://www.linkedin.com/in/alena-n-80966153/
+- **GitHub:** https://github.com/gihsism
+- **Summary Index:** https://alenanikolskaia.com/llms.txt
+
+---
+
+## Summary
+
+Alena Nikolskaia is a Zurich-based finance advisor, technical accounting specialist, and AI product builder with over 13 years of experience across Big Four external financial audit, Fortune 500 corporate finance, and technical accounting advisory. She advises corporates at CFO and board level on GAAP conversions, IPO readiness, M&A accounting, and implementation of new accounting standards (IFRS, US GAAP), while building AI products for accounting workflows and personal projects.
+
+---
+
+## Professional Career
+
+### Senior Manager, Technical Accounting Advisory Services — KPMG AG (Zurich, Switzerland)
+- **Period:** Apr 2025 – Present
+- **Organization:** [KPMG Switzerland](https://kpmg.com/ch/en.html) — [Accounting Advisory Services](https://kpmg.com/ch/en/services/audit/accounting-advisory-corporates.html)
+- **Scope:** Leads client engagements across GAAP conversions, IPO readiness, M&A accounting, and new accounting standards implementation at CFO and board level, from complex transaction analysis and regulatory compliance to standing up finance functions. Alongside advisory engagements, develops AI solutions for accounting workflows and presents on AI in accounting at KPMG client events.
+
+### Technical Accounting Manager & AI Product Owner — Hitachi Energy (Zurich, Switzerland)
+- **Period:** May 2020 – Mar 2025
+- **Organization:** [Hitachi Energy](https://www.hitachienergy.com/)
+- **Scope:** Led a global US GAAP-to-IFRS conversion across 120+ entities in 62 countries. Interpreted complex transactions, managed financial reporting and controlling, and drove finance transformation initiatives including SAP S/4HANA and Tagetik implementations. Delivered 40+ webinars training 300+ financial controllers worldwide on accounting updates and new standards. Pioneered an internal AI accounting chatbot as Lead SME and functional owner.
+
+### Auditor → Senior Auditor → Junior Manager, External Audit — KPMG (Moscow → Bristol → Zurich)
+- **Period:** Sep 2012 – May 2020
+- **Locations:** Russia, United Kingdom, Switzerland
+- **Scope:** Eight years across three KPMG offices and countries, progressing from auditor to manager. Delivered 100+ external audits across US GAAP, IFRS, and SOX for clients in energy, natural resources, pharmaceuticals, technology, and industrial sectors. Designed the SOX compliance audit program for ABB, coordinated 80+ component audit teams, and managed up to 9 concurrent engagements. Earned ACCA membership and the Swiss Audit License.
+
+---
+
+## Passion Project (Non-Commercial Personal Project)
+
+### Womanie
+- **Role:** AI Product Owner · Personal Project (Free time, non-commercial)
+- **Website:** https://womanie.info/
+- **GitHub:** https://github.com/gihsism/womanie-bloom-care
+- **Description:** A non-commercial personal passion project built in Alena's spare time, inspired by her own fertility journey. She owns the product end-to-end — shaping the roadmap, designing the experience, and building hands-on — covering AI-assisted cycle tracking, symptom logging, and secure medical document management across the reproductive journey from first period through menopause.
+- **Topics:** AI Health Assistant, Telehealth, Cycle Tracking, HIPAA Compliant, Wearable Integration
+
+---
+
+## Side Projects & Public Tools
+
+### IFRS 18 Conversion Tool
+- **Live URL:** https://alenanikolskaia.com/IFRS18analysis
+- **GitHub:** https://github.com/gihsism/ifrs18tool
+- **Description:** An AI tool designed and built to analyse financial statements for IFRS 18 impact — generating compliant P&L, balance sheet, and cash flow presentations with aggregation analysis, Management-defined Performance Measures (MPM) disclosures, and transition reconciliation.
+
+### IFRS Disclosure Checklist
+- **Live URL:** https://alenanikolskaia.com/disclosurechecklistIFRS
+- **GitHub:** https://github.com/gihsism/disclosure-checklist
+- **Description:** An AI-powered IFRS disclosure compliance analyser designed to streamline financial statement disclosure checklist reviews for reporting teams.
+
+### StudiesCheck
+- **Live URL:** https://studiescheck.com/
+- **GitHub:** https://github.com/gihsism/mtec-tracker
+- **Description:** A degree planning and ECTS credit progress tracker for MAS MTEC students at ETH Zurich that recommends courses based on background and career goals and is used by fellow students.
+
+### Accounting for AI Software
+- **GitHub:** https://github.com/gihsism/accountingforaisoftwarev2
+- **Description:** A personal technical exploration of how to account for AI-generated software and digital assets under IFRS and US GAAP, which later informed technical accounting work at KPMG.
+
+### Autonomous Agent (AI Market Radar)
+- **GitHub:** https://github.com/gihsism/job-monitor-agent
+- **Description:** A hands-on engineering sandbox for building production-style AI agents — autonomous scraping, LLM-based ranking, scheduling, and personalised digests to practise agentic workflows end-to-end.
+
+### GenAI Zurich 2026 Schedule
+- **Live URL:** https://alenanikolskaia.com/gaz26_schedule.html
+- **Description:** Interactive conference schedule for the GenAI Zurich 2026 conference.
+
+---
+
+## Education & Professional Credentials
+
+### Degrees & Continuing Education
+- **MAS in Management, Technology & Economics (MTEC)** — [ETH Zurich](https://mas-mtec.ethz.ch/) (In progress, expected Jun 2027)
+- **CAS in Artificial Intelligence and Software Development** — [ETH Zurich](https://inf.ethz.ch/continuing-education/CAS-AIS.html) (Completed 2024)
+- **BSc in Finance** — Higher School of Economics (Completed 2016)
+- **MSc in Sociology** — Lomonosov Moscow State University (Completed 2011)
+
+### Professional Credentials
+- Member of ACCA (Association of Chartered Certified Accountants), 2016
+- Swiss Audit License, 2020
+- CAS in Artificial Intelligence and Software Development, ETH Zurich, 2024
+
+---
+
+## Civic Engagement
+
+### Verein Russland der Zukunft (Future Russia CH)
+- **Website:** https://www.futurerussia.ch/en
+- **Role:** Co-founder / Co-organizer
+- **Description:** A Swiss association established in early 2022 to give voice to Russian expatriates opposing the war in Ukraine and Putin's regime, amplifying anti-war voices from the Russian diaspora. Key events include the May 2022 Zurich rally ("I am Russian and I am against the war") and demonstrations in Bern calling for stronger international sanctions.
+
+---
+
+## Areas of Expertise
+
+- International Financial Reporting Standards (IFRS), including IFRS 18 presentation and disclosures
+- US GAAP & US GAAP-to-IFRS conversions
+- External financial audit & Sarbanes-Oxley (SOX) compliance
+- IPO readiness, M&A accounting, and complex transaction advisory
+- Finance transformation (SAP S/4HANA, CCH Tagetik)
+- AI in accounting, agentic workflows, and AI product ownership
