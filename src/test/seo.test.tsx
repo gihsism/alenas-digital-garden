@@ -16,7 +16,7 @@ describe("SEO, indexing, and AI-agent discoverability", () => {
     const doc = new DOMParser().parseFromString(indexHtml, "text/html");
 
     it("includes canonical URL, robots directives, OG, and valid Twitter meta tags", () => {
-      expect(doc.title).toContain("Alena Nikolskaia");
+      expect(doc.title).toContain("Alena Buckley");
       expect(doc.querySelector('link[rel="canonical"]')?.getAttribute("href")).toBe(`${SITE_URL}/`);
       expect(doc.querySelector('meta[name="robots"]')?.getAttribute("content")).toContain("index, follow");
       expect(doc.querySelector('meta[property="og:image"]')?.getAttribute("content")).toBe(
@@ -60,7 +60,7 @@ describe("SEO, indexing, and AI-agent discoverability", () => {
       const person = parsed["@graph"].find(
         (node: { "@type": string }) => node["@type"] === "Person",
       );
-      expect(person.name).toBe("Alena Nikolskaia");
+      expect(person.name).toBe("Alena Buckley");
       expect(person.worksFor.name).toBe("KPMG Switzerland");
       expect(person.sameAs).toContain("https://www.linkedin.com/in/alena-n-80966153/");
       expect(person.sameAs).toContain("https://github.com/gihsism");
@@ -90,7 +90,7 @@ describe("SEO, indexing, and AI-agent discoverability", () => {
       const llms = fs.readFileSync(path.join(ROOT, "public/llms.txt"), "utf8");
       const llmsFull = fs.readFileSync(path.join(ROOT, "public/llms-full.txt"), "utf8");
 
-      expect(llms).toMatch(/^# Alena Nikolskaia/m);
+      expect(llms).toMatch(/^# Alena Buckley/m);
       expect(llms).toContain(`${SITE_URL}/llms-full.txt`);
       expect(llms).toContain("KPMG Switzerland");
       expect(llms).toContain("IFRS 18 Conversion Tool");
@@ -107,7 +107,7 @@ describe("SEO, indexing, and AI-agent discoverability", () => {
       const manifest = JSON.parse(
         fs.readFileSync(path.join(ROOT, "public/site.webmanifest"), "utf8"),
       );
-      expect(manifest.name).toBe("Alena Nikolskaia");
+      expect(manifest.name).toBe("Alena Buckley");
       expect(manifest.start_url).toBe("/");
     });
   });
@@ -155,7 +155,7 @@ describe("SEO, indexing, and AI-agent discoverability", () => {
 
     it("prerenders complete semantic HTML for non-JS crawlers and AI agents", () => {
       const homeHtml = renderServer("/");
-      expect(homeHtml).toContain("Alena Nikolskaia");
+      expect(homeHtml).toContain("Alena Buckley");
       expect(homeHtml).toContain("KPMG Switzerland");
       expect(homeHtml).toContain("Hitachi Energy");
       expect(homeHtml).toContain("IFRS 18 Conversion Tool");

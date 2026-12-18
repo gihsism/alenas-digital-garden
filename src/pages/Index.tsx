@@ -20,7 +20,7 @@ const Index = () => {
         className="py-8 text-center font-body text-xs text-muted-foreground tracking-wider"
         suppressHydrationWarning
       >
-        © {new Date().getFullYear()} Alena Nikolskaia. All rights reserved.
+        © {new Date().getFullYear()} Alena Buckley. All rights reserved.
       </footer>
     </main>
   );

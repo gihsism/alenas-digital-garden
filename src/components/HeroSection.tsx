@@ -6,7 +6,7 @@ const HeroSection = () => {
           Personal website of
         </p>
         <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-medium text-foreground leading-[1.1] mb-8 animate-fade-up" style={{ animationDelay: '0.1s' }}>
-          Alena Nikolskaia
+          Alena Buckley
         </h1>
         <div className="w-16 h-px bg-accent mx-auto my-8 animate-fade-up" style={{ animationDelay: '0.3s' }} aria-hidden="true" />
         <p className="font-body text-xs tracking-[0.3em] uppercase text-muted-foreground max-w-2xl mx-auto animate-fade-up" style={{ animationDelay: '0.4s' }}>
