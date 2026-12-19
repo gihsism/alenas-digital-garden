@@ -35,6 +35,44 @@
     }
   ],
   "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "alenanikolskaia.com"
+        }
+      ],
+      "destination": "https://www.alenabuckley.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.alenanikolskaia.com"
+        }
+      ],
+      "destination": "https://www.alenabuckley.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "alenabuckley.com"
+        }
+      ],
+      "destination": "https://www.alenabuckley.com/:path*",
+      "permanent": true
+    }
   ]
 }

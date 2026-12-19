@@ -1,4 +1,4 @@
-export const SITE_URL = "https://alenanikolskaia.com";
+export const SITE_URL = "https://www.alenabuckley.com";
 export const OG_IMAGE_URL = `${SITE_URL}/og-image.png`;
 
 export interface RouteSeoConfig {
@@ -84,13 +84,13 @@ export const ROUTE_SEO: Record<string, RouteSeoConfig> = {
     robots: "noindex, follow",
     ogType: "website",
     noscriptSummary:
-      "Canonical page for the IFRS Disclosure Checklist is https://alenanikolskaia.com/disclosurechecklistIFRS.",
+      "Canonical page for the IFRS Disclosure Checklist is https://www.alenabuckley.com/disclosurechecklistIFRS.",
   },
 };
 
 export const NOT_FOUND_SEO: RouteSeoConfig = {
   title: "Page Not Found | Alena Buckley",
-  description: "The requested page could not be found on alenanikolskaia.com.",
+  description: "The requested page could not be found on alenabuckley.com.",
   canonical: `${SITE_URL}/`,
   robots: "noindex, nofollow",
   ogType: "website",

@@ -26,7 +26,7 @@ describe("SEO, indexing, and AI-agent discoverability", () => {
         `${SITE_URL}/og-image.png`,
       );
       expect(doc.querySelector('meta[name="twitter:domain"]')?.getAttribute("content")).toBe(
-        "alenanikolskaia.com",
+        "www.alenabuckley.com",
       );
       expect(doc.querySelector('meta[property^="twitter:"]')).toBeNull();
     });

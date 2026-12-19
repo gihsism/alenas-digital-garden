@@ -31,7 +31,7 @@ const sideProjects = [
   },
   {
     name: "GenAI Zurich 2026 Schedule",
-    url: "https://alenanikolskaia.com/gaz26_schedule.html",
+    url: "https://www.alenabuckley.com/gaz26_schedule.html",
     description: "Interactive schedule for the GenAI Zurich 2026 conference.",
   },
 ];

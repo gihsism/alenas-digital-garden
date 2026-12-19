@@ -50,16 +50,16 @@ describe("Security hardening verification", () => {
       const expectedDefault = `${DEFAULT_STREAMLIT_URL}/?embed=true&embed_options=light_theme%2Cshow_padding`;
       const jsScheme = "javascript";
 
-      expect(buildStreamlitEmbedUrl(`${jsScheme}:alert(1)`, "https://alenanikolskaia.com")).toBe(
+      expect(buildStreamlitEmbedUrl(`${jsScheme}:alert(1)`, "https://www.alenabuckley.com")).toBe(
         expectedDefault,
       );
-      expect(buildStreamlitEmbedUrl("http://other.streamlit.app", "https://alenanikolskaia.com")).toBe(
+      expect(buildStreamlitEmbedUrl("http://other.streamlit.app", "https://www.alenabuckley.com")).toBe(
         expectedDefault,
       );
-      expect(buildStreamlitEmbedUrl("https://evil.example.com", "https://alenanikolskaia.com")).toBe(
+      expect(buildStreamlitEmbedUrl("https://evil.example.com", "https://www.alenabuckley.com")).toBe(
         expectedDefault,
       );
-      expect(buildStreamlitEmbedUrl("not-a-valid-url", "https://alenanikolskaia.com")).toBe(
+      expect(buildStreamlitEmbedUrl("not-a-valid-url", "https://www.alenabuckley.com")).toBe(
         expectedDefault,
       );
       expect(
@@ -74,7 +74,7 @@ describe("Security hardening verification", () => {
       expect(
         buildStreamlitEmbedUrl(
           "https://other-app.streamlit.app/v2/ifrs18",
-          "https://alenanikolskaia.com",
+          "https://www.alenabuckley.com",
         ),
       ).toBe(
         "https://other-app.streamlit.app/v2/ifrs18/?embed=true&embed_options=light_theme%2Cshow_padding",

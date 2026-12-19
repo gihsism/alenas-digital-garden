@@ -67,6 +67,6 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://alenanikolskaia.com/sitemap.xml
-# LLM-friendly structured profile: https://alenanikolskaia.com/llms.txt
-# Complete LLM-friendly profile: https://alenanikolskaia.com/llms-full.txt
+Sitemap: https://www.alenabuckley.com/sitemap.xml
+# LLM-friendly structured profile: https://www.alenabuckley.com/llms.txt
+# Complete LLM-friendly profile: https://www.alenabuckley.com/llms-full.txt

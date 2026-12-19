@@ -4,18 +4,18 @@
 
 ## Complete Profile
 
-- [Full Structured Profile (Markdown)](https://alenanikolskaia.com/llms-full.txt): Complete career history, education, credentials, projects, civic engagement, and verified links in one self-contained document.
-- [Homepage](https://alenanikolskaia.com/): Personal website of Alena Buckley.
+- [Full Structured Profile (Markdown)](https://www.alenabuckley.com/llms-full.txt): Complete career history, education, credentials, projects, civic engagement, and verified links in one self-contained document.
+- [Homepage](https://www.alenabuckley.com/): Personal website of Alena Buckley.
 
 ## Projects & Tools
 
-- [IFRS 18 Conversion Tool](https://alenanikolskaia.com/IFRS18analysis): AI tool built to analyse financial statements for IFRS 18 impact, including P&L, balance sheet, and cash flow presentation, aggregation analysis, MPM disclosures, and transition reconciliation. Source: https://github.com/gihsism/ifrs18tool
-- [IFRS Disclosure Checklist](https://alenanikolskaia.com/disclosurechecklistIFRS): AI-powered IFRS disclosure compliance analyser for financial reporting teams. Source: https://github.com/gihsism/disclosure-checklist
+- [IFRS 18 Conversion Tool](https://www.alenabuckley.com/IFRS18analysis): AI tool built to analyse financial statements for IFRS 18 impact, including P&L, balance sheet, and cash flow presentation, aggregation analysis, MPM disclosures, and transition reconciliation. Source: https://github.com/gihsism/ifrs18tool
+- [IFRS Disclosure Checklist](https://www.alenabuckley.com/disclosurechecklistIFRS): AI-powered IFRS disclosure compliance analyser for financial reporting teams. Source: https://github.com/gihsism/disclosure-checklist
 - [StudiesCheck](https://studiescheck.com/): Degree planning and ECTS progress tracker for ETH Zurich MAS MTEC students. Source: https://github.com/gihsism/mtec-tracker
 - [Womanie](https://womanie.info/): Non-commercial personal passion project in women's health where Alena serves as end-to-end product owner (AI-assisted cycle tracking, symptom logging, medical document management). Source: https://github.com/gihsism/womanie-bloom-care
 - [Accounting for AI Software](https://github.com/gihsism/accountingforaisoftwarev2): Exploration of accounting for AI-generated software and digital assets under IFRS and US GAAP.
 - [Autonomous Agent (AI Market Radar)](https://github.com/gihsism/job-monitor-agent): Sandbox project for production-style agentic workflows (scraping, LLM ranking, scheduling, digests).
-- [GenAI Zurich 2026 Schedule](https://alenanikolskaia.com/gaz26_schedule.html): Interactive conference schedule for GenAI Zurich 2026.
+- [GenAI Zurich 2026 Schedule](https://www.alenabuckley.com/gaz26_schedule.html): Interactive conference schedule for GenAI Zurich 2026.
 
 ## Credentials & Education
 

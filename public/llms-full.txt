@@ -1,12 +1,12 @@
 # Alena Buckley — Full Profile
 
-- **Canonical URL:** https://alenanikolskaia.com/
+- **Canonical URL:** https://www.alenabuckley.com/
 - **Location:** Zurich, Switzerland
 - **Headline:** Finance & Accounting · AI · Product Owner
 - **Current Role:** Senior Manager, Technical Accounting Advisory Services at KPMG Switzerland (Zurich)
 - **LinkedIn:** https://www.linkedin.com/in/alena-n-80966153/
 - **GitHub:** https://github.com/gihsism
-- **Summary Index:** https://alenanikolskaia.com/llms.txt
+- **Summary Index:** https://www.alenabuckley.com/llms.txt
 
 ---
 
@@ -49,12 +49,12 @@ Alena Buckley is a Zurich-based finance advisor, technical accounting specialist
 ## Side Projects & Public Tools
 
 ### IFRS 18 Conversion Tool
-- **Live URL:** https://alenanikolskaia.com/IFRS18analysis
+- **Live URL:** https://www.alenabuckley.com/IFRS18analysis
 - **GitHub:** https://github.com/gihsism/ifrs18tool
 - **Description:** An AI tool designed and built to analyse financial statements for IFRS 18 impact — generating compliant P&L, balance sheet, and cash flow presentations with aggregation analysis, Management-defined Performance Measures (MPM) disclosures, and transition reconciliation.
 
 ### IFRS Disclosure Checklist
-- **Live URL:** https://alenanikolskaia.com/disclosurechecklistIFRS
+- **Live URL:** https://www.alenabuckley.com/disclosurechecklistIFRS
 - **GitHub:** https://github.com/gihsism/disclosure-checklist
 - **Description:** An AI-powered IFRS disclosure compliance analyser designed to streamline financial statement disclosure checklist reviews for reporting teams.
 
@@ -72,7 +72,7 @@ Alena Buckley is a Zurich-based finance advisor, technical accounting specialist
 - **Description:** A hands-on engineering sandbox for building production-style AI agents — autonomous scraping, LLM-based ranking, scheduling, and personalised digests to practise agentic workflows end-to-end.
 
 ### GenAI Zurich 2026 Schedule
-- **Live URL:** https://alenanikolskaia.com/gaz26_schedule.html
+- **Live URL:** https://www.alenabuckley.com/gaz26_schedule.html
 - **Description:** Interactive conference schedule for the GenAI Zurich 2026 conference.
 
 ---
